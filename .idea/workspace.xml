@@ -105,7 +105,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "v8.3",
+    "git-widget-placeholder": "master",
     "last_opened_file_path": "/home/cuibaihao/PycharmProjects/PythonProject2",
     "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.eslint": "true",
@@ -273,7 +273,7 @@
       <workItem from="1767677884797" duration="3184000" />
       <workItem from="1767930177699" duration="1876000" />
       <workItem from="1767933761796" duration="1470000" />
-      <workItem from="1768110976761" duration="9137000" />
+      <workItem from="1768110976761" duration="10724000" />
     </task>
     <task id="LOCAL-00001" summary="初始创建V6.3">
       <option name="closed" value="true" />
@@ -339,6 +339,7 @@
     <MESSAGE value="初始创建V8.0" />
     <MESSAGE value="初始创建V8.1" />
     <MESSAGE value="初始创建V8.2" />
+    <MESSAGE value="仓库恢复后，提交本地最新修改" />
     <MESSAGE value="初始创建V8.3" />
     <option name="LAST_COMMIT_MESSAGE" value="初始创建V8.3" />
   </component>
