@@ -22,7 +22,7 @@ from typing import Optional
 import chromadb
 from app.api.audio_api import router as audio_router
 
-
+# 这是主函数
 app = FastAPI(title="Enterprise KB Assistant")
 
 
