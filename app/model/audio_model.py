@@ -74,6 +74,15 @@ class AudioSearchHit(BaseModel):
     score: Optional[float] = None
     clip_url: Optional[str] = None
 
+class AudioCitation(BaseModel):
+    audio_id: str
+    segment_id: str
+    start_ms: int
+    end_ms: int
+    text: str
+    clip_url: str
+    score: Optional[float] = None
+
 
 
 

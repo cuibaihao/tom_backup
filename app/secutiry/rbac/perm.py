@@ -4,6 +4,7 @@ from fastapi import HTTPException
 from streamlit import status
 
 from app.db.rbac_db import get_user_permissions
+from app.model.auth_model import UserInDB
 from app.perm import _raise_403, _resolve_perms
 
 
@@ -58,3 +59,7 @@ def allowed_kb_visibilities(perms: Iterable[str] | None) -> list[str]:
     if "kb.view_internal" in p or "kb.manage_docs" in p:
         allowed.append("internal")
     return allowed
+
+
+def require_kb_manage_docs(user: UserInDB) -> None:
+    check_permission(user, "kb.manage_docs")

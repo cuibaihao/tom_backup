@@ -28,8 +28,7 @@ from app.model.audio_model import (
     AudioSearchHit,
     AudioCitation,
 )
-from app.rbac.rbac_check_permission import require_kb_manage_docs
-from app.rbac.rbac_service import allowed_kb_visibilities
+from app.secutiry.rbac.perm import allowed_kb_visibilities, require_kb_manage_docs
 from app.tasks.audio_tasks import audio_ingest_task
 
 
