@@ -39,7 +39,7 @@ def rerank_scores(query: str, texts: list[str]) -> list[float]:
             enc = tok(  # 这一段是tokenizer编码
                 [query] * len(chunk),  # 把同一个query复制成batch大小，让它与每个候选文本一一配对
                 chunk,  # 候选文本列表
-                padding=True,  # 把batch内序列padding成同长度，便于组成张量，要求张亮大小一致，想像成规则二位数组
+                padding=True,  # 把batch内序列padding成同长度，便于组成张量，要求张量大小一致，想像成规则二位数组
                 truncation=True,  # 超长就截断
                 max_length=int(getattr(settings, "audio_rerank_max_len", 512)),  # 截断的最大token长度默认512
                 return_tensors="pt",  # 返回PyTorch张量字典，通常包含input_ids和attention_mask等等
@@ -53,3 +53,13 @@ def rerank_scores(query: str, texts: list[str]) -> list[float]:
 
             out.extend([float(x) for x in s.cpu().tolist()])  # s.cpu()确保张量在CPU上，然后把tensor转成float加入out
     return out
+
+
+text=[
+    "张三有20个苹果",
+    "王五有4个苹果",
+    "今天天气怎么样?"
+]
+print(rerank_scores("张三有几个苹果?", text))
+
+

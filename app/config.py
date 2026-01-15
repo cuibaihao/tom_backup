@@ -41,5 +41,7 @@ class Settings(BaseModel):
     audio_dir: str = "data/audio"
     audio_wav_dir: str = "data/audio_wav"
     audio_clip_dir: str = "data/audio_clips"
+    audio_rerank_model: str = os.getenv("AUDIO_RERANK_MODEL", "BAAI/bge-reranker-base")
+
 
 settings = Settings()

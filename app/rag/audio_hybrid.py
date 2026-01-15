@@ -127,7 +127,7 @@ def hybrid_search(
     # 按rerank_score重新排序，如果分数太低-1e9就放到后面
     candidates.sort(key=lambda x: (x.rerank_score if x.rerank_score is not None else -1e9), reverse=True)
 
-    if min_rerank_score is not None:  # 如果设置了阈值：删掉rerank分数太低的候选
+    if min_rerank_score is not None:  # 如果设置了阈值：删掉rerank分数太低的候选
         candidates = [c for c in candidates if (c.rerank_score or -1e9) >= float(min_rerank_score)]
 
     return candidates[:k]
